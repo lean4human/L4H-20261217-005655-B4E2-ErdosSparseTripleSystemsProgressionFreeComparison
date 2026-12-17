@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005655-B4E2-ErdosSparseTripleSystemsProgressionFreeComparison",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "cb8b54f5b7bcc8720c57823ae0212506afcfcbfb3bc572bbae5900d6291139cd",
+      "source": {
+        "revision": "78cc73d11221f53915a672a26691776e6bf555ce",
+        "path": "README.md",
+        "sha256": "3c7b3cedc6a22976535efe9ba001093da910f35effd8ed8a45d534c3e548bb64",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Paul Erdős, Problems and results in combinatorial number theory, Section I, printed page 300, equation (8).",
+        "prior_credit": "Erdős credits Imre Ruzsa with the lower bound for six, seven and eight vertices in the paragraph following equation (8)."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does $\\operatorname{ex}_3(n,\\mathcal{F}_k)\\asymp_k n\\,r_{k-3}(n)$ hold as $n\\to\\infty$ for every $k\\geq 6$? Equivalently, for each such $k$, determine whether there are constants $c_1,c_2>0$ and an integer $N$ for which the following inequalities hold for all $n\\geq N$.\n\n$$c_1 n\\,r_{k-3}(n)\\leq \\operatorname{ex}_3(n,\\mathcal{F}_k)\\leq c_2 n\\,r_{k-3}(n)$$",
+          "title": "Erdős’s arithmetic progression comparison for the Brown–Erdős–Sós problem",
+          "value": "The two-sided estimate would express the extremal number for these sparse triple systems through the maximum size of a progression-free set."
+        },
+        "zh": {
+          "statement": "对每个 $k\\geq 6$，当 $n\\to\\infty$ 时是否有 $\\operatorname{ex}_3(n,\\mathcal{F}_k)\\asymp_k n\\,r_{k-3}(n)$？等价地，问对每个这样的 $k$ 是否存在常数 $c_1,c_2>0$ 和整数 $N$，使以下不等式对所有 $n\\geq N$ 成立。\n\n$$c_1 n\\,r_{k-3}(n)\\leq \\operatorname{ex}_3(n,\\mathcal{F}_k)\\leq c_2 n\\,r_{k-3}(n)$$",
+          "title": "Erdős 关于 Brown–Erdős–Sós 问题的等差数列比较问题",
+          "value": "这一双边估计将这些稀疏三均匀超图的极值边数与无指定长度等差数列集合的最大基数联系起来。"
+        }
+      }
+    }
+  }
 }
